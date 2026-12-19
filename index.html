@@ -13,11 +13,23 @@
       max-inline-size: var(--paragraph-line-length);
       overflow-wrap: break-word;
     }
+
+    .publication-title {
+      font-size: calc(1em + 2px);
+    }
+
+    .publication-authors {
+      color: #666;
+    }
+
+    .publication-authors strong {
+      color: #000;
+    }
   </style>
 </head>
 <body>
   <header>
-    <img src="images/profile.jpg" alt="Profile photo">
+    <img src="images/profile.jpg" alt="Profile photo", style="max-width: 200px">
     <h1>Jinsun Yoo</h1>
   </header>
 
@@ -29,13 +41,13 @@
           Prior to coming to Atlanta, I received my Bachelor's degree in Seoul National University (SNU), Korea. 
         </p>
         <p>
-          My dissertation research aims to make it easier to predict the performance of distributed ML workloads. The work looks at several layers of the configuration space - workload, collective, network fabric- and combines simulation with ground truth, in stack execution. My CV is available <a href="files/cv.pdf" target="_blank">here</a>.
+          My dissertation research aims to make it easier to predict the performance of distributed ML workloads. The work looks at several layers of the configuration space - workload, collective, network fabric- and combines simulation with ground truth, in stack execution. My resume is available <a href="files/resume.pdf" target="_blank">here</a>.
         </p>
         <p>
           At my free time I play the double bass as a proud member of the <a href="https://emorysymphony.org/" target="_blank">Emory University Symphony Orchestra (EUSO)</a>.
         </p>
         <p>
-          I can be reached at firstname at gatech dot edu.
+          I can be reached at firstname at gatech dot edu. Last updated: Dec 19, 2026.
         </p>
       </div>
     </section>
@@ -43,19 +55,11 @@
       <hr>
       <h2>News!!</h2>
       <p>
-        <b>Jun 27, 2026</b>We organized a <a href="https://astra-sim.github.io/tutorials/isca-2026" target="_blank">tutorial</a> for ASTRA-sim in ISCA 2026 with great success!<br>
+        <b>Dec 15, 2026</b> Genie has been accepted to <a href="https://conferences.sigcomm.org/co-next/2027" target="_blank">CoNEXT 2027</a>!! This work was the result of collaboration across HPE, Keysight, Harvard, and Georgia Tech.
+        The camera ready version will be updated shortly. A 2-page poster abstract for NSDI 2025 is available <a href="https://arxiv.org/abs/2504.20854" target="_blank">here</a> but keep in mind a lot has changed in the final version.<br>
       </p>
       <p>
-        <b>Jun 23, 2026</b> EPL's <a href="https://dl.acm.org/doi/10.1145/2933267.2933317" target="_blank">Foglets paper</a> won the Test of Time award in DEBS 2026!<br>
-      </p>
-      <p>
-        <b>May 11, 2026</b> After a year of part time, remote internship I started a full time summer internship at the Networking and Distributed System Labs of HPE Labs<br>
-      </p>
-      <p>
-        <b>Apr 27, 2026</b> The community-driven paper on Chakra will appear in <a href="https://mlsys.org/" target="_blank">MLSys 2026!</a><br>
-      </p>
-      <p>
-        <b>Apr 25, 2026</b> I gave a <a href="https://ispass.org/ispass2026/workshopstutorials.php" target="_blank">tutorial in ISPASS 2026</a>. The tutorial explains how the collective API work can fill in the gap of ML performance prediction by allowing simulators to model arbitrary collective algorithms.<br>
+        <b>Jun 27, 2026</b> We organized a <a href="https://astra-sim.github.io/tutorials/isca-2026" target="_blank">tutorial</a> for ASTRA-sim in ISCA 2026 with great success!<br>
       </p>
     </section>
 
@@ -63,35 +67,47 @@
       <hr>
       <h2>Select Publications</h2>
       <p>
-        <b>Jinsun Yoo</b>, Meghan Cowan, Zheng Du, Changhai Man, Srinivas Sridharan, Tushar Krishna,<br>
-        <i>Flint: Compiler Enabled Cluster-Free Design Space Exploration for Distributed ML</i>, arxiv preprint <a href="https://arxiv.org/abs/2604.17550" target="_blank">link</a>
+        <strong class="publication-title">GENIE: GPU-Free Network Testing for Distributed ML Workloads</strong><br>
+        <span class="publication-authors"><strong>Jinsun Yoo</strong>, Lianjie Cao, Bob Lantz, Khaled Diab, Jit Gupta, Tarun Banka, Ariel Cohen, Dan Mihailescu, Winston Liu, ChonLam Lao, Puneet Sharma, Minlan Yu, Tushar Krishna</span><br>
+        <span class="publication-meta">CoNEXT 2027 (to appear)</span>
       </p>
 
       <p>
-        Srinivas Sridharan, ..., <b>Jinsun Yoo</b>, ..., Tushar Krishna,</br>
-        <i>MLCommons Chakra: Advancing Performance Benchmarking and Co-Design Using Standardized Execution Traces</i>, MLSys 2026 (to appear)
+        <strong class="publication-title">Flint: Compiler Enabled Cluster-Free Design Space Exploration for Distributed ML</strong><br>
+        <span class="publication-authors"><strong>Jinsun Yoo</strong>, Meghan Cowan, Zheng Du, Changhai Man, Srinivas Sridharan, Tushar Krishna</span><br>
+        <span class="publication-meta">arxiv preprint <a href="https://arxiv.org/abs/2604.17550" target="_blank">link</a></span>
       </p>
 
       <p>
-        <b>Jinsun Yoo</b>, William Won, Meghan Cowan, Nan(Ted) Jiang, Benjamin Klenk, Srinivas Sridharan, Tushar Krishna,</br>
-        <i>Towards a Standardized Representation for Deep Learning Collective Algorithms</i>, IEEE Micro, vol 45, no. 2, 2024 OR IEEE Hot Interconnects, 2024 (HotI ‘24) <a href="https://ieeexplore.ieee.org/abstract/document/10910230/" target="_blank">link</a>
+        <strong class="publication-title">MLCommons Chakra: Advancing Performance Benchmarking and Co-Design Using Standardized Execution Traces</strong><br>
+        <span class="publication-authors">Srinivas Sridharan, Theodor-Adrian Badea, Taekyung Heo, Brian Coutinho, Sheng Fu, Sanshan Gao, Phio Tian, Josh Ladd, Joongun Park, Hanjiang Wu, Changhai Man, <strong>Jinsun Yoo</strong>, Huan Xu, William Won, Ziwei Li, Winston Liu, Andy Balogh, Dan Mihailescu, Bradford M. Beckmann, Vinay Ramakrishnaiah, Spandan More, Saeed Rashidi, Louis Feng, Ashwin Ramachandran, Puneet Sharma, Mehryar Garakani, Vijay Reddi, David Kanter, Tushar Krishna</span><br>
+        <span class="publication-meta">MLSys 2026 <a href="https://arxiv.org/abs/2605.11333" target="_blank">link</a></span>
       </p>
 
       <p>
-        Difei Cao, <b>Jinsun Yoo</b> (co-first author), Zhuangdi Xu, Enrique Saurez, Harshit Gupta, Tushar Krishna, Umakishore Ramachandran,</br>
-        <i>MicroEdge: a multi-tenant edge cluster system architecture for scalable camera processing</i>, ACM Middleware, 2022 (Middleware ‘22) <a href="https://dl.acm.org/doi/10.1145/3528535.3565254" target="_blank">link</a></br>
+        <strong class="publication-title">Towards a Standardized Representation for Deep Learning Collective Algorithms</strong><br>
+        <span class="publication-authors"><strong>Jinsun Yoo</strong>, William Won, Meghan Cowan, Nan(Ted) Jiang, Benjamin Klenk, Srinivas Sridharan, Tushar Krishna</span><br>
+        <span class="publication-meta">IEEE Micro, vol 45, no. 2, 2024 OR IEEE Hot Interconnects, 2024 (HotI ‘24) <a href="https://ieeexplore.ieee.org/abstract/document/10910230/" target="_blank">link</a></span>
+      </p>
+
+      <p>
+        <strong class="publication-title">MicroEdge: a multi-tenant edge cluster system architecture for scalable camera processing</strong><br>
+        <span class="publication-authors">Difei Cao, <strong>Jinsun Yoo</strong> (co-first author), Zhuangdi Xu, Enrique Saurez, Harshit Gupta, Tushar Krishna, Umakishore Ramachandran</span><br>
+        <span class="publication-meta">ACM Middleware, 2022 (Middleware ‘22) <a href="https://dl.acm.org/doi/10.1145/3528535.3565254" target="_blank">link</a></span><br>
         <b>Best Paper Award!!</b>
       </p>
 
       <h2>Other Publications</h2>
       <p>
-        Jaewon Lee, Hyunggyu Park, Seungwoo Cha, <b>Jinsun Yoo</b>, Srujan Penta, Tushar Krishna, Muhannad Bakir,</br>
-        <i>Demonstration of a 200×200 mm2 Glass Substrate for Large Area Packages</i>, ECTC, 2026 (to appear)
+        <strong class="publication-title">Demonstration of a 200×200 mm2 Glass Substrate for Large Area Packages</strong><br>
+        <span class="publication-authors">Jaewon Lee, Hyunggyu Park, Seungwoo Cha, <strong>Jinsun Yoo</strong>, Srujan Penta, Tushar Krishna, Muhannad Bakir</span><br>
+        ECTC, 2026, <a href="https://ieeexplore.ieee.org/abstract/document/11561146" target="_blank">link</a>
       </p> 
 
       <p>
-        Anirudh Sarma, <b>Jinsun Yoo</b>, Jithin Sojan, Umakishore Ramachandran, Myungjin Lee,</br>
-        <i>FEO: Efficient Resource Allocation for FaaS at the Edge</i>, ACM International Conference on Distributed and Event-based Systems, 2024 (DEBS ‘24) <a href="https://dl.acm.org/doi/10.1145/3629104.3666033" target="_blank">link</a>
+        <strong class="publication-title">FEO: Efficient Resource Allocation for FaaS at the Edge</strong><br>
+        <span class="publication-authors">Anirudh Sarma, <strong>Jinsun Yoo</strong>, Jithin Sojan, Umakishore Ramachandran, Myungjin Lee</span><br>
+        ACM International Conference on Distributed and Event-based Systems, 2024 (DEBS ‘24) <a href="https://dl.acm.org/doi/10.1145/3629104.3666033" target="_blank">link</a>
       </p>
     </section>
 
@@ -99,6 +115,8 @@
       <hr>
       <h3>My Other Life</h3>
       <p>
+        <img src="images/EUSO_2627_Cycle2.jpg" alt="EUSO WSS" style="width: 100%; max-width: 100px;">
+        <img src="images/EUSO_2627_Cycle1.jpg" alt="EUSO Faure Requiem" style="width: 100%; max-width: 100px;">
         <img src="images/euso_mahler5.png" alt="EUSO Mahler 5" style="width: 100%; max-width: 100px;">
       </p>
     </section>
